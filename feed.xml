@@ -23,6 +23,43 @@
     <Level>HBO</Level>
     <StartingDatePlaces>
         <StartingDatePlace>
+          <ID>rec1nlcGPBbTMz9O6</ID>
+          <Startdate>2027-09-09</Startdate>
+          <Place>Online</Place>
+          <StartdateIsMonthOnly>false</StartdateIsMonthOnly>
+          <Enddate>2027-09-23</Enddate>
+          <EnddateIsMonthOnly>false</EnddateIsMonthOnly>
+          <StartGuaranteed>false</StartGuaranteed>
+          <MaxNumberOfSeats>12</MaxNumberOfSeats>
+          <AvailableSeats>11</AvailableSeats>
+          <Schedule>
+            <CourseDay>
+              <ID>rec1nlcGPBbTMz9O6-dag1</ID>
+              <Date>2027-09-09</Date>
+              <Name lang="nl"><![CDATA[Sessie 1]]></Name>
+              <StartTime>09:00</StartTime>
+              <EndTime>10:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>rec1nlcGPBbTMz9O6-dag2</ID>
+              <Date>2027-09-16</Date>
+              <Name lang="nl"><![CDATA[Sessie 2]]></Name>
+              <StartTime>09:00</StartTime>
+              <EndTime>10:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>rec1nlcGPBbTMz9O6-dag3</ID>
+              <Date>2027-09-23</Date>
+              <Name lang="nl"><![CDATA[Sessie 3]]></Name>
+              <StartTime>09:00</StartTime>
+              <EndTime>10:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+          </Schedule>
+        </StartingDatePlace>
+        <StartingDatePlace>
           <ID>rec2fSflwEL0HKwbt</ID>
           <Startdate>2027-01-07</Startdate>
           <Place>Online</Place>
@@ -1891,6 +1928,43 @@
     <Level>HBO</Level>
     <StartingDatePlaces>
         <StartingDatePlace>
+          <ID>rec1HVcVUViExRcoV</ID>
+          <Startdate>2027-09-09</Startdate>
+          <Place>Online</Place>
+          <StartdateIsMonthOnly>false</StartdateIsMonthOnly>
+          <Enddate>2027-09-23</Enddate>
+          <EnddateIsMonthOnly>false</EnddateIsMonthOnly>
+          <StartGuaranteed>false</StartGuaranteed>
+          <MaxNumberOfSeats>12</MaxNumberOfSeats>
+          <AvailableSeats>12</AvailableSeats>
+          <Schedule>
+            <CourseDay>
+              <ID>rec1HVcVUViExRcoV-dag1</ID>
+              <Date>2027-09-09</Date>
+              <Name lang="nl"><![CDATA[Sessie 1]]></Name>
+              <StartTime>09:00</StartTime>
+              <EndTime>10:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>rec1HVcVUViExRcoV-dag2</ID>
+              <Date>2027-09-16</Date>
+              <Name lang="nl"><![CDATA[Sessie 2]]></Name>
+              <StartTime>09:00</StartTime>
+              <EndTime>10:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>rec1HVcVUViExRcoV-dag3</ID>
+              <Date>2027-09-23</Date>
+              <Name lang="nl"><![CDATA[Sessie 3]]></Name>
+              <StartTime>09:00</StartTime>
+              <EndTime>10:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+          </Schedule>
+        </StartingDatePlace>
+        <StartingDatePlace>
           <ID>recBFwCpnEdxWjBT6</ID>
           <Startdate>2027-05-20</Startdate>
           <Place>Online</Place>
@@ -2423,7 +2497,7 @@
           </Schedule>
         </StartingDatePlace>
         <StartingDatePlace>
-          <ID>recuoODnTHePKJ8Ei</ID>
+          <ID>recq8si7bqYqiA0c9</ID>
           <Startdate>2027-06-08</Startdate>
           <Place>Online</Place>
           <StartdateIsMonthOnly>false</StartdateIsMonthOnly>
@@ -2434,27 +2508,27 @@
           <AvailableSeats>12</AvailableSeats>
           <Schedule>
             <CourseDay>
-              <ID>recuoODnTHePKJ8Ei-dag1</ID>
+              <ID>recq8si7bqYqiA0c9-dag1</ID>
               <Date>2027-06-08</Date>
               <Name lang="nl"><![CDATA[Sessie 1]]></Name>
-              <StartTime>15:00</StartTime>
-              <EndTime>16:30</EndTime>
+              <StartTime>09:00</StartTime>
+              <EndTime>10:30</EndTime>
               <Place>Online</Place>
             </CourseDay>
             <CourseDay>
-              <ID>recuoODnTHePKJ8Ei-dag2</ID>
+              <ID>recq8si7bqYqiA0c9-dag2</ID>
               <Date>2027-06-15</Date>
               <Name lang="nl"><![CDATA[Sessie 2]]></Name>
-              <StartTime>15:00</StartTime>
-              <EndTime>16:30</EndTime>
+              <StartTime>09:00</StartTime>
+              <EndTime>10:30</EndTime>
               <Place>Online</Place>
             </CourseDay>
             <CourseDay>
-              <ID>recuoODnTHePKJ8Ei-dag3</ID>
+              <ID>recq8si7bqYqiA0c9-dag3</ID>
               <Date>2027-06-22</Date>
               <Name lang="nl"><![CDATA[Sessie 3]]></Name>
-              <StartTime>15:00</StartTime>
-              <EndTime>16:30</EndTime>
+              <StartTime>09:00</StartTime>
+              <EndTime>10:30</EndTime>
               <Place>Online</Place>
             </CourseDay>
           </Schedule>
@@ -3038,6 +3112,43 @@
     <ProductType>classroom</ProductType>
     <Level>HBO</Level>
     <StartingDatePlaces>
+        <StartingDatePlace>
+          <ID>rec0XPIVi7fOBGrcC</ID>
+          <Startdate>2027-02-01</Startdate>
+          <Place>Online</Place>
+          <StartdateIsMonthOnly>false</StartdateIsMonthOnly>
+          <Enddate>2027-02-15</Enddate>
+          <EnddateIsMonthOnly>false</EnddateIsMonthOnly>
+          <StartGuaranteed>false</StartGuaranteed>
+          <MaxNumberOfSeats>12</MaxNumberOfSeats>
+          <AvailableSeats>12</AvailableSeats>
+          <Schedule>
+            <CourseDay>
+              <ID>rec0XPIVi7fOBGrcC-dag1</ID>
+              <Date>2027-02-01</Date>
+              <Name lang="nl"><![CDATA[Sessie 1]]></Name>
+              <StartTime>19:00</StartTime>
+              <EndTime>20:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>rec0XPIVi7fOBGrcC-dag2</ID>
+              <Date>2027-02-08</Date>
+              <Name lang="nl"><![CDATA[Sessie 2]]></Name>
+              <StartTime>19:00</StartTime>
+              <EndTime>20:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>rec0XPIVi7fOBGrcC-dag3</ID>
+              <Date>2027-02-15</Date>
+              <Name lang="nl"><![CDATA[Sessie 3]]></Name>
+              <StartTime>19:00</StartTime>
+              <EndTime>20:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+          </Schedule>
+        </StartingDatePlace>
         <StartingDatePlace>
           <ID>recAmMjGExsCt3EP3</ID>
           <Startdate>2027-03-05</Startdate>
