@@ -393,7 +393,7 @@
           <EnddateIsMonthOnly>false</EnddateIsMonthOnly>
           <StartGuaranteed>true</StartGuaranteed>
           <MaxNumberOfSeats>12</MaxNumberOfSeats>
-          <AvailableSeats>10</AvailableSeats>
+          <AvailableSeats>9</AvailableSeats>
           <Schedule>
             <CourseDay>
               <ID>rec9LmDAuYiN1L7R0-dag1</ID>
@@ -1157,6 +1157,109 @@
     <Trainers>
       <Trainer>
         <Email>trixvanhest@gmail.com</Email>
+      </Trainer>
+    </Trainers>
+  </Product>
+  <Product>
+    <ID>PP-028-sp</ID>
+    <Name>Telefonisch klantcontact | Van koud telefoontje tot vervolgafspraak, op jouw manier.</Name>
+    <Description><![CDATA[<h1>Introductie</h1><p>Outbound bellen is een belangrijke commerciële vaardigheid, maar voor veel professionals ook een uitdaging. Hoe wek je vertrouwen bij iemand die jouw telefoontje niet verwacht? Hoe zorg je ervoor dat iemand blijft luisteren? En hoe reageer je op een afwijzing?<br/>In deze praktijkgerichte training ontdek je hoe je vanuit relevantie, vertrouwen en authenticiteit nieuwe klantgesprekken opent. Je ontwikkelt je eigen belaanpak, oefent met herkenbare situaties en past het geleerde tussen de sessies direct toe. Zo vergroot je je zelfvertrouwen, ontwikkel je je commerciële gespreksvaardigheden en leer je doelgericht toe te werken naar een vervolgafspraak.</p><h1>Sessie 1: Wie wil je aan de lijn?</h1><p>In deze sessie ontdek je dat een succesvol telefoongesprek begint met een goede voorbereiding. Je brengt jouw wensklant in kaart, onderzoekt welke behoeften en uitdagingen deze klant heeft en bepaalt waarom jouw telefoontje relevant is.<br/>Je formuleert een overtuigend verhaal rondom je eigen aanbod en stelt een concrete bellijst samen, met voor iedere klant een relevante aanleiding om contact op te nemen. Je sluit de sessie af met een persoonlijk belplan waarmee je direct in de praktijk aan de slag gaat.</p><h1>Sessie 2: De eerste tien seconden</h1><p>De eerste indruk bepaalt in belangrijke mate het verloop van een telefoongesprek. In deze sessie ontdek je hoe je overkomt aan de telefoon en welke invloed jouw stem, woordkeuze en houding hebben op de ander.<br/>Je ontwikkelt een persoonlijke gespreksopening waarmee je vertrouwen wekt, relevantie creëert en de aandacht van de klant vasthoudt. Door interactieve oefeningen en feedback scherp je jouw aanpak verder aan. Tussen de sessies test je jouw gespreksopening bij echte klanten.</p><h1>Sessie 3: Wat doe je met een 'nee'?</h1><p>'Geen interesse', 'We zitten al goed' of 'Stuur maar een mailtje': hoe ga je effectief om met deze veelvoorkomende reacties?<br/>In deze sessie werk je met bezwaren en situaties uit je eigen praktijk. Je leert achterhalen wat er achter een bezwaar zit, hoe je rustig en professioneel reageert en hoe je het gesprek op een natuurlijke manier voortzet, met respect voor de keuze van de klant.<br/>Daarnaast oefen je met het maken van concrete vervolgafspraken en het effectief opvolgen van klanten. Je sluit af met een persoonlijk actieplan om outbound bellen structureel onderdeel te maken van je werkzaamheden.</p><h1>Onderwerpen</h1><p>In deze training komen de volgende onderwerpen aan bod:<br/>- Je wensklant scherp krijgen<br/>- Waarom iemand naar jou zou luisteren<br/>- Leads kiezen die de moeite waard zijn, elk met een reden om nu te bellen<br/>- De eerste tien seconden aan de telefoon<br/>- Overkomen zoals je bedoelt<br/>- Omgaan met een nee<br/>- Een afspraak vastzetten<br/>- Opvolgen zonder te zeuren</p><h1>Leerdoelen</h1><p>Na deze 3 sessie kun je: <br/>- je wensklant in één adem omschrijven en uitleggen waarom die klant naar jou zou luisteren;<br/>- een lijst maken met mensen die de moeite waard zijn om te bellen, elk met een reden om nu te bellen;<br/>- een opening bouwen die klinkt als jij, vertrouwen wekt en de ander laat doorpraten;<br/>- rustig blijven en het gesprek gaande houden als iemand nee zegt;<br/>- een gesprek afronden met een vervolgafspraak die vaststaat;<br/>- een eigen plan volhouden om te blijven bellen en op te volgen.</p><h1>Doelgroep</h1><p>Deze training is geschikt voor professionals die op eigen initiatief telefonisch contact opnemen met nieuwe of bestaande klanten en hun commerciële gespreksvaardigheden willen verbeteren.<br/>Denk hierbij aan accountmanagers, salesprofessionals, commercieel medewerkers, relatiebeheerders en professionals in de financiële en zakelijke dienstverlening en telecom.<br/>Of je nu klanten informeert over nieuwe mogelijkheden, commerciële kansen onderzoekt of afspraken wilt maken voor een persoonlijk gesprek: in deze training leer je hoe je op een authentieke en professionele manier waardevolle klantgesprekken opent.</p><h1>Aanvangsniveau</h1><p>Voor deze training is geen specifiek aanvangsniveau vereist. Het is een pré als outbound bellen onderdeel is van je werkzaamheden. De training is geschikt voor zowel beginnende als ervaren commerciële professionals.</p><h1>Opzet van dit programma</h1><p>Deze training bestaat uit 3 interactieve online sessies van 1,5 uur via Teams. Je leert van een ervaren trainer en je werkt samen met andere deelnemers in breakout rooms aan korte opdrachten en casussen. Zo leer je ook van elkaar.<br/>Tussen de sessies pas je het geleerde direct toe in gesprekken met je eigen klanten. Jouw praktijkervaringen vormen het uitgangspunt voor de volgende sessie.</p><h1>Certificaat</h1><p>Rond je deze training succesvol af, dan ontvang je een persoonlijk certificaat van deelname. Een waardevolle erkenning van de kennis en vaardigheden die je tijdens de training hebt ontwikkeld en een mooie aanvulling op je professionele portfolio.</p>]]></Description>
+    
+    <Language>nl</Language>
+    <Price>525</Price>
+    <VatIncluded>no</VatIncluded>
+    <VatAmount>110.25</VatAmount>
+    <PricePeriod>all</PricePeriod>
+    <PriceComplete>true</PriceComplete>
+    <CourseType>training</CourseType>
+    <Duration>3</Duration>
+    <DurationUnit>weeks</DurationUnit>
+    <Studyload>4.5</Studyload>
+    <StudyloadUnit>hours</StudyloadUnit>
+    <Completion>Certificaat</Completion>
+    <MaxParticipants>12</MaxParticipants>
+    <WebAddress>https://tafelgasten.com/online-trainingen/oplossingsgericht-werken-ogw-van-probleem-naar-oplossing/</WebAddress>
+    <ProductType>classroom</ProductType>
+    <Level>HBO</Level>
+    <StartingDatePlaces>
+        <StartingDatePlace>
+          <ID>rec4gP9UTcrQWabxo</ID>
+          <Startdate>2027-02-09</Startdate>
+          <Place>Online</Place>
+          <StartdateIsMonthOnly>false</StartdateIsMonthOnly>
+          <Enddate>2027-02-23</Enddate>
+          <EnddateIsMonthOnly>false</EnddateIsMonthOnly>
+          <StartGuaranteed>false</StartGuaranteed>
+          <MaxNumberOfSeats>12</MaxNumberOfSeats>
+          <AvailableSeats>11</AvailableSeats>
+          <Schedule>
+            <CourseDay>
+              <ID>rec4gP9UTcrQWabxo-dag1</ID>
+              <Date>2027-02-09</Date>
+              <Name lang="nl"><![CDATA[Sessie 1]]></Name>
+              <StartTime>15:00</StartTime>
+              <EndTime>16:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>rec4gP9UTcrQWabxo-dag2</ID>
+              <Date>2027-02-16</Date>
+              <Name lang="nl"><![CDATA[Sessie 2]]></Name>
+              <StartTime>15:00</StartTime>
+              <EndTime>16:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>rec4gP9UTcrQWabxo-dag3</ID>
+              <Date>2027-02-23</Date>
+              <Name lang="nl"><![CDATA[Sessie 3]]></Name>
+              <StartTime>15:00</StartTime>
+              <EndTime>16:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+          </Schedule>
+        </StartingDatePlace>
+        <StartingDatePlace>
+          <ID>recuiuOJIsnptXPiJ</ID>
+          <Startdate>2027-01-12</Startdate>
+          <Place>Online</Place>
+          <StartdateIsMonthOnly>false</StartdateIsMonthOnly>
+          <Enddate>2027-01-26</Enddate>
+          <EnddateIsMonthOnly>false</EnddateIsMonthOnly>
+          <StartGuaranteed>false</StartGuaranteed>
+          <MaxNumberOfSeats>12</MaxNumberOfSeats>
+          <AvailableSeats>12</AvailableSeats>
+          <Schedule>
+            <CourseDay>
+              <ID>recuiuOJIsnptXPiJ-dag1</ID>
+              <Date>2027-01-12</Date>
+              <Name lang="nl"><![CDATA[Sessie 1]]></Name>
+              <StartTime>15:00</StartTime>
+              <EndTime>16:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>recuiuOJIsnptXPiJ-dag2</ID>
+              <Date>2027-01-19</Date>
+              <Name lang="nl"><![CDATA[Sessie 2]]></Name>
+              <StartTime>15:00</StartTime>
+              <EndTime>16:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>recuiuOJIsnptXPiJ-dag3</ID>
+              <Date>2027-01-26</Date>
+              <Name lang="nl"><![CDATA[Sessie 3]]></Name>
+              <StartTime>15:00</StartTime>
+              <EndTime>16:30</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+          </Schedule>
+        </StartingDatePlace>
+    </StartingDatePlaces>
+    <Trainers>
+      <Trainer>
+        <Email>rocher@callr.nl</Email>
       </Trainer>
     </Trainers>
   </Product>
