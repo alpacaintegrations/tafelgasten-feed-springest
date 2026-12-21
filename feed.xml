@@ -2498,7 +2498,7 @@
           <Startdate>2027-03-09</Startdate>
           <Place>Online</Place>
           <StartdateIsMonthOnly>false</StartdateIsMonthOnly>
-          <Enddate>2027-03-09</Enddate>
+          <Enddate>2027-03-23</Enddate>
           <EnddateIsMonthOnly>false</EnddateIsMonthOnly>
           <StartGuaranteed>false</StartGuaranteed>
           <MaxNumberOfSeats>12</MaxNumberOfSeats>
@@ -2508,6 +2508,22 @@
               <ID>recbSxpvzmAGpVb7g-dag1</ID>
               <Date>2027-03-09</Date>
               <Name lang="nl"><![CDATA[Sessie 1]]></Name>
+              <StartTime>09:30</StartTime>
+              <EndTime>11:00</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>recbSxpvzmAGpVb7g-dag2</ID>
+              <Date>2027-03-16</Date>
+              <Name lang="nl"><![CDATA[Sessie 2]]></Name>
+              <StartTime>09:30</StartTime>
+              <EndTime>11:00</EndTime>
+              <Place>Online</Place>
+            </CourseDay>
+            <CourseDay>
+              <ID>recbSxpvzmAGpVb7g-dag3</ID>
+              <Date>2027-03-23</Date>
+              <Name lang="nl"><![CDATA[Sessie 3]]></Name>
               <StartTime>09:30</StartTime>
               <EndTime>11:00</EndTime>
               <Place>Online</Place>
